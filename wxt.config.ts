@@ -12,7 +12,8 @@ export default defineConfig({
     name: 'ezCompare',
     description:
       'Compare prices and delivery times for the product you are viewing across reputable US stores.',
-    // Host permissions for the store allowlist and api.ebay.com are added in phase 2 and 3.
-    permissions: ['storage'],
+    permissions: ['storage', 'offscreen'],
+    // Store domains are added here as their adapters are implemented (PLAN.md section 8).
+    host_permissions: [],
   },
 });

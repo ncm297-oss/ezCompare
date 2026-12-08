@@ -2,7 +2,7 @@
 
 A browser extension that checks other reputable US stores for the product you are viewing and shows price, shipping and delivery time in a small popup.
 
-Status: phase 1 (product detection). The extension detects products on store pages and logs them to the page's developer console. It does not compare anything yet. See [PLAN.md](PLAN.md) for the full design and build phases.
+Status: phase 2 in progress. The extension detects products, shows a pill in the corner of product pages and a comparison popup. No store adapters exist yet, so every store shows "Not supported yet". See [PLAN.md](PLAN.md) for the full design and build phases.
 
 ## Requirements
 
@@ -45,9 +45,9 @@ Tests never contact live stores (PLAN.md section 11).
 
 ```
 entrypoints/   extension entry points: background, content script, options page
-src/core/      shared types and constants
+src/core/      types, settings, cache, request limits, matching, ranking, comparison
 src/detect/    product detection (JSON-LD, microdata, Open Graph) and its fixtures
 src/adapters/  store allowlist and per-store code (Amazon detection fallback so far)
-src/ui/        UI components
+src/ui/        pill and popup (rendered in a shadow root)
 tests/e2e/     Playwright tests that load the built extension
 ```
